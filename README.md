@@ -1,3 +1,28 @@
+# CEUNIA | Prototipo de motor intradía 3-6-9
+
+> **Estado:** experimento de software con datos sintéticos. No es un sistema de trading productivo ni una recomendación de inversión.
+
+Este repositorio contiene un prototipo Python de un motor experimental que combina escalas temporales, modelos lineales online, ponderación tipo ensemble, señales de coherencia, control básico de posición y seguimiento de errores.
+
+## Alcance de la demo
+
+- Genera una serie de precios sintética para probar el flujo.
+- Calcula características a distintas escalas.
+- Actualiza modelos durante la simulación.
+- Produce predicciones y posiciones simuladas.
+
+## Límites importantes
+
+- El ejemplo usa datos generados localmente, no cotizaciones de mercado en tiempo real.
+- El ejecutor modifica una posición interna de simulación, no envía órdenes a un broker.
+- No hay validación de rentabilidad, robustez fuera de muestra, costos reales, slippage ni cumplimiento regulatorio demostrados por esta demo.
+- No conectes cuentas, claves API ni fondos reales con este prototipo.
+
+## Requisitos
+
+Python con numpy y pandas.
+
+---
 # Ceunia
 Integración simbiótica 
 Python
