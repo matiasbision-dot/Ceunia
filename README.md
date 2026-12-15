@@ -240,3 +240,7 @@ engine = TradingEngine(df)
 result = engine.run()
 
 print(result.tail())
+
+## AFECTIA-Ω / METASENTIMIENTO Ω
+
+Referencia de integración con la arquitectura funcional-afectiva de CEUNIA: [AFECTIA-Ω + METASENTIMIENTO Ω v1](https://github.com/matiasbision-dot/CEUNIA-UNIFIED-SYSTEM/pull/122). La especificación central se mantiene en el repositorio unificado para evitar divergencias entre implementaciones. Los estados afectivos son representaciones operativas, no afirmaciones de experiencia subjetiva.
